@@ -1,0 +1,349 @@
+/* =========================
+   FONDO GENERAL
+========================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b
+    );
+
+    min-height: 100vh;
+}
+
+/* =========================
+   CONTENEDOR
+========================= */
+
+.contenedor {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.hero {
+    height: 300px;
+    background-image: url('https://computronica.net/images/productos.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 25px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.hero-overlay {
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(4px);
+    background: rgba(15, 23, 42, .55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.hero-logo {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #93c5fd;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .4);
+}
+
+.hero-texto {
+    text-align: center;
+}
+
+.hero-texto h1 {
+    color: white;
+    font-size: 3.5rem;
+    margin: 0;
+    transition: all .3s ease;
+    cursor: default;
+}
+
+.hero-texto h1:hover {
+    transform: scale(1.05);
+    letter-spacing: 1px;
+    text-shadow: 0 0 15px rgba(59, 130, 246, 0.6);
+}
+.hero-texto p {
+    color: #cbd5e1;
+    font-size: 1.2rem;
+}
+
+/* =========================
+   PANEL SUPERIOR
+========================= */
+
+.panel-superior {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    margin-bottom: 40px;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+
+.formulario-panel {
+    flex: 2;
+}
+
+.contador {
+    background: #3b82f6;
+    color: white;
+    width: fit-content;
+    margin-bottom: 20px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+form {
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+}
+
+label {
+    display: block;
+    color: #0f172a;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    font-size: 15px;
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #3b82f6;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-2px) scale(1.03);
+    background: #2563eb;
+}
+
+/* =========================
+   ERRORES
+========================= */
+
+.error {
+    color: #fca5a5;
+    font-size: 14px;
+}
+
+/* =========================
+   RESUMEN INVENTARIO
+========================= */
+
+.resumen-panel {
+    flex: 1;
+    background: #eff6ff;
+    color: #0f172a;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+    margin-top: 68px;
+}
+
+.resumen-panel h2 {
+    margin-top: 0;
+}
+
+.stock-item {
+    display: flex;
+    justify-content: space-between;
+    background: #dbeafe;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+/* =========================
+   TITULOS GENERALES
+========================= */
+
+h2 {
+    text-align: center;
+    color: #0f172a(148, 152, 218);
+    margin-bottom: 25px;
+}
+
+/* =========================
+   PRODUCTOS
+========================= */
+
+.lista-productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* =========================
+   TARJETAS
+========================= */
+
+.card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.12);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(59, 130, 246, 0.20);
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 10px;
+    margin: 0;
+    font-size: 16px;
+}
+
+.card p {
+    padding: 0 10px;
+    color: #475569;
+    font-size: 13px;
+}
+
+/* =========================
+   PRECIO
+========================= */
+
+.precio {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+/* =========================
+   CATEGORÍA
+========================= */
+
+.categoria {
+    display: inline-block;
+    margin: 10px 15px;
+    background: #dbeafe;
+    color: #1e3a8a;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* =========================
+   BOTÓN ELIMINAR
+========================= */
+
+.card button {
+    width: calc(100% - 30px);
+    margin: 15px;
+    background: #ef4444;
+}
+
+.card button:hover {
+    background: #dc2626;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+    .panel-superior {
+        flex-direction: column;
+    }
+
+    .formulario-panel,
+    .resumen-panel {
+        width: 100%;
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .contenedor {
+        padding: 15px;
+    }
+
+    form {
+        padding: 15px;
+    }
+
+    .lista-productos {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        height: 400px;
+    }
+
+    .hero-overlay {
+        flex-direction: column;
+    }
+
+    .hero-logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .hero-texto h1 {
+        font-size: 2.2rem;
+    }
+}
